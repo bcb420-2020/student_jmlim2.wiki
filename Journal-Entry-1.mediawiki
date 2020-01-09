@@ -1,6 +1,6 @@
 __TOC__
 =Course Set up=
-===objective===
+===Objective===
 *Explore the GitHub wiki and set up the Wiki page
 *Create course journal
 Time estimated: 1 hours; taken: 3 hours
