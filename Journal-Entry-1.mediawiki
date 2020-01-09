@@ -7,4 +7,4 @@ __TOC__
 ===Progress===
 ===Conclusion===
 ==Notes and References==
-[https://github.com/bcb420-2020/student_jmlim2/wiki, '''Category:BCH420-2020_Journal''']
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
