@@ -6,8 +6,9 @@ __TOC__
 Time estimated: 1 hours; taken: 3 hours
 Date started: 01/08/2020; date completed: 01/09/2020 
 ===Progress===
-*Use mediaWiki format to create wiki page
-*Use Markdown format to create copyright information since templates does not support in github wikimedia
+'''Form Wikipage'''
+*Use MediaWiki format to create wiki page
+*Use Markdown format to create copyright information since templates does not support in GitHub MediaWiki
 <source code = "R">
 [![CC BY 4.0][cc-by-image]][cc-by] This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License][cc-by]. Follow the link to learn more.
 
@@ -15,6 +16,7 @@ Date started: 01/08/2020; date completed: 01/09/2020
 [cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
 </source>
+
 
 ===Conclusion===
 ==Notes and References==
