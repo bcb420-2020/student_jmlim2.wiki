@@ -1,2 +1,11 @@
-=Table of Contents=
-* My info
+__TOC__
+
+=My info=
+* Name: Jongmin Lim
+* Github Handle: jmlim2
+*Link to course Repo: https://github.com/bcb420-2020/student_jmlim2
+
+=Journal Entries=
+* Joun
+
+=Insight=
