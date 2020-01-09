@@ -5,3 +5,5 @@
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg 
 This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International
 License][cc-by] Follow the link to learn more.
+
+{{CC-BY}}
