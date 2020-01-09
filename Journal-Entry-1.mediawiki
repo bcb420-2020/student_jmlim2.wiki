@@ -1,0 +1,10 @@
+__TOC__
+=Course Set up=
+===objective===
+*Set up the Wiki page
+*Time estimated: 1 hours; taken: 3 hours
+*Date started: 01/08/2020; date completed: 01/09/2020 
+===Progress===
+===Conclusion===
+==Notes and References==
+[https://github.com/bcb420-2020/student_jmlim2/wiki, '''Category:BCH420-2020_Journal''']
