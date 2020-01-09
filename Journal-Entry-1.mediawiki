@@ -1,10 +1,14 @@
 __TOC__
 =Course Set up=
 ===objective===
-*Set up the Wiki page
-*Time estimated: 1 hours; taken: 3 hours
-*Date started: 01/08/2020; date completed: 01/09/2020 
+*Explore the GitHub wiki and set up the Wiki page
+*Create course journal
+Time estimated: 1 hours; taken: 3 hours
+Date started: 01/08/2020; date completed: 01/09/2020 
 ===Progress===
+*Use mediaWiki format to create wiki page
+*Use Markdown format to create copyright information since templates does not support in github wikimedia
+#
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
