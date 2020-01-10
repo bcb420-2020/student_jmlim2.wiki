@@ -1,5 +1,7 @@
 __TOC__
 =Course Set up=
+*Set up Docker
+*Create a new image and container of bcb420 Dockerfile
 ===Objective===
 Time estimated: ; taken: 
 Date started: ; date completed:  
