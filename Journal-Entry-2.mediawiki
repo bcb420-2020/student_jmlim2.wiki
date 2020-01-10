@@ -3,7 +3,7 @@ __TOC__
 ===Objective===
 *Set up Docker
 *Create a new image and container of bcb420 Dockerfile
-Time estimated: 2 hours ; taken: 
+Time estimated: 2 hours ; taken: 8
 Date started: 01/09/2020; date completed: 01/10/2020 
 ===Progress===
 *Not able to install Docker with Window 10, require window 10 pro
@@ -16,14 +16,20 @@ Date started: 01/09/2020; date completed: 01/10/2020
 *Takes 30 to 40 minutes just to run code to create image
 *Create docker container by run (name of container is jmlim_test)
 <source = code>docker container create --name <name of container> -p 88:88 bioconductor/release_core2:R3.6.0_Bioc3.9</source>
+*Run <source = code>docker ps -a</source> to check container was created
 <source = code>
-docker ps -a
-
 CONTAINER ID        IMAGE                                    COMMAND                      CREATED              STATUS       
 bb53b6690f6b        bioconductor/release_core2:R3.6.0_Bioc3.9   "/init"                  5 minutes ago       Created                                                     jmlim_test
 00a6df0a63b0        bioconductor/release_core2:R3.6.0_Bioc3.9   "R"                      9 minutes ago       Up 9 minutes                8787/tcp                        distracted_meninsky
 807738e939ad        e5eb471161f4                                "/bin/sh -c 'install…"   50 minutes ago      Exited (1) 13 minutes ago                                   affectionate_gauss
 </source>
+
 ===Conclusion===
+*Learn how to set up the docker with image and container
+*Docker is useful in the way to maintain working environment consistently
+*I still need to go over the some of the information about docker since still not understand docker fully
+*'''Next''': Go over the Preparatory Materials and Prerequisites
 ==Notes and References==
+*Click [https://docs.docker.com/toolbox/toolbox_install_windows/ '''here'''] to install Docker toolbox
+*Click [https://docker-curriculum.com/ '''here'''] to learn about basic of docker
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
