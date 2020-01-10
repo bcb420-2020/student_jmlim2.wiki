@@ -6,6 +6,8 @@ __TOC__
 *Link to course Repo: https://github.com/bcb420-2020/student_jmlim2
 
 =Journal Entries=
+* [[Journal template]]
 * [[Journal Entry 1]] - Course set up
+* [[Journal Entry 2]] - Docker set up
 
 =Insight=
