@@ -12,8 +12,7 @@ Date started: 01/09/2020; date completed: 01/10/2020
 *Create folder and text file on directory, Docker Tool box for mine
 *Copy the code from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile '''BCB420 Dockerfile''']
 *Save the code on empty text file
-*On terminal, run <source = code>docker build -t <name of image></source>
-*Takes 30 to 40 minutes just to run code to create image
+*On terminal, run <source = code>docker build -t <name of image></source> to create image (Takes 30 to 40 minutes)
 *Create docker container by run (name of container is jmlim_test)
 <source = code>docker container create --name <name of container> -p 88:88 bioconductor/release_core2:R3.6.0_Bioc3.9</source>
 *Run <source = code>docker ps -a</source> to check container was created
