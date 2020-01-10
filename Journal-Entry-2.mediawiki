@@ -1,11 +1,13 @@
 __TOC__
-=Course Set up=
+=Docker Set up=
+===Objective===
 *Set up Docker
 *Create a new image and container of bcb420 Dockerfile
-===Objective===
-Time estimated: ; taken: 
-Date started: ; date completed:  
+Time estimated: 2 hours ; taken: 
+Date started: 01/09/2020; date completed:  
 ===Progress===
+*Not able to install Docker with Window 10, require window 10 pro
+*Install [https://docs.docker.com/toolbox/toolbox_install_windows/ '''Docker toolbox''']
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
