@@ -17,7 +17,8 @@ Date started: 01/08/2020; date completed: 01/09/2020
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
 </source>
 
-
 ===Conclusion===
+*Learn how to set up the Gitwiki
+*Next: install Docker and create image and container
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
