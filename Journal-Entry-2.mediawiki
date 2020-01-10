@@ -13,7 +13,7 @@ Date started: 01/09/2020; date completed: 01/10/2020
 *Copy the code from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile '''BCB420 Dockerfile''']
 *Save the code on empty text file
 *On terminal, run <source = code>docker build -t <name of image></source>
-*Takes long to build image
+*Takes 30 to 40 minutes just to run code to create image
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
