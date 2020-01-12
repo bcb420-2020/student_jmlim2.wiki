@@ -18,7 +18,7 @@ Date started: 01/11/2020; date completed: 01/12/2020
 #<URL> this contents is written by <name of classmate>
 *Data Backup
 #My computer already has backup
-#[https://www.pcmag.com/article/250364/the-beginners-guide-to-pc-backup '''this article'''] shows variety of way of backup
+#[https://www.pcmag.com/article/250364/the-beginners-guide-to-pc-backup '''This article'''] shows variety of way of backup
 #Back up by using online drive is bets of U of T student since every student get free 1TB data storage of OneDrive
 *Netiquette
 *Technical Questions
