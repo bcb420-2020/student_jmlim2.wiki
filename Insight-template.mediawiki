@@ -1,13 +1,14 @@
 __TOC__
-==Template==
+=Template=
+===Code===
 <source lang="R">
-====<Insight Title>====
+ ====<Insight Title>====
  
  <context... >
  ;<insight>
  :<date>
  
  {{Vspace}}
-</source>
+ </source>
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
