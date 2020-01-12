@@ -9,5 +9,6 @@ __TOC__
 * [[Journal template]]
 * [[Journal Entry 1]] - Course set up
 * [[Journal Entry 2]] - Docker set up
+* [[Journal Entry 3]] - Bioinfo Prep
 
 =Insight=
