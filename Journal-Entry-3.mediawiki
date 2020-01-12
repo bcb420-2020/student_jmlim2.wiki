@@ -4,13 +4,33 @@ __TOC__
 *Go over Unit 1 Bioinfo Prep
 *Learn how to edit wiki, journal, and insight
 *Learn about Plagiarism, data backup, netiquette, and more
-Time estimated: 4 hours; taken: 
-Date started: 01/11/2020; date completed:  
+Time estimated: 4 hours; taken: 5 hours
+Date started: 01/11/2020; date completed: 01/12/2020 
 ===Progress===
 *Wiki-Editing
 #Remember some of them from BCH441
 #Some will not work it Github
+*Insights
+#Copy the template and create page for insight template
+*Plagiarism and academic integrity (Task)
+#Site article with APA format
+#<code>#<URL> this code is written by <author> </code>
+#<URL> this contents is written by <name of classmate>
+*Data Backup
+#My computer already has backup
+#[https://www.pcmag.com/article/250364/the-beginners-guide-to-pc-backup '''this article'''] shows variety of way of backup
+#Back up by using online drive is bets of U of T student since every student get free 1TB data storage of OneDrive
+*Netiquette
+*Technical Questions
+#Already read in BCH441, I will review when I need it
+*Information Source for Bioinformatics
+#[https://academic.oup.com/nar/article/48/D1/D314/5626529?searchresult=1 '''Genome3D'''] is database that provide consensus structural of protein
+*Reddit attract my interest since I use it a lot when I try to find information about anything, from personal to school stuff
 
 ===Conclusion===
+*There are many rules, netiquette and plagiarism,that I need to follow
+*Need to prepare a lot of stuff before start code
+*Next: Review the R
+
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
