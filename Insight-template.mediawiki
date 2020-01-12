@@ -1,0 +1,10 @@
+Template
+<source lang="R">
+====<Insight Title>====
+ 
+ <context... >
+ ;<insight>
+ :<date>
+ 
+ {{Vspace}}
+</source>
