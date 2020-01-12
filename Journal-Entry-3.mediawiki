@@ -7,6 +7,10 @@ __TOC__
 Time estimated: 4 hours; taken: 
 Date started: 01/11/2020; date completed:  
 ===Progress===
+*Wiki-Editing
+#Remember some of them from BCH441
+#Some will not work it Github
+
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
