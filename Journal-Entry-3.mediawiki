@@ -1,8 +1,11 @@
 __TOC__
-=Course Set up=
+=Bioinfo Prep=
 ===Objective===
-Time estimated: ; taken: 
-Date started: ; date completed:  
+*Go over Unit 1 Bioinfo Prep
+*Learn how to edit wiki, journal, and insight
+*Learn about Plagiarism, data backup, netiquette, and more
+Time estimated: 4 hours; taken: 
+Date started: 01/11/2020; date completed:  
 ===Progress===
 ===Conclusion===
 ==Notes and References==
