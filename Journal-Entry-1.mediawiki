@@ -8,6 +8,7 @@ Date started: 01/08/2020; date completed: 01/09/2020
 ===Progress===
 '''Form Wikipage'''
 *Use MediaWiki format to create wiki page
+*Create Journal template
 *Use Markdown format to create copyright information since templates does not support in GitHub MediaWiki
 <source code = "R">
 [![CC BY 4.0][cc-by-image]][cc-by] This copyrighted material is licensed under a [Creative Commons Attribution 4.0 International License][cc-by]. Follow the link to learn more.
