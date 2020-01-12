@@ -12,3 +12,4 @@ __TOC__
 * [[Journal Entry 3]] - Bioinfo Prep
 
 =Insight=
+*[[Insight template]]
