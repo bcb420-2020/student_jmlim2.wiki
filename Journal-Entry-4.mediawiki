@@ -1,9 +1,58 @@
 __TOC__
 =R Basics=
 ===Objective===
-Time estimated: ; taken: 
+*Set up the R and RStudio
+*Go over the RStudio and learn console and how to get help
+Time estimated: 1 hours ; taken: 1.5 hours
 Date started: 01/12/2020; date completed: 01/13/2020 
 ===Progress===
+*Installing R and RStudio
+#Already install R and RStudio and go over in BCH441
+#<code>search()</code>, no seqinr detected
+#Install seqinr by using code on [https://bcb420-2020.github.io/R_basics/r-install.html#task-3 '''learning unit''']
+*Setup R to work with it
+#Already setup NewProject in BCH441
+#Already set up the working directory
+<source = "R">
+> getwd()
+[1] "C:/Users/jmlim/OneDrive/Documents"
+</source>
+<source = "R">
+> list.files()
+[1] "AlienFX"                                                   
+[2] "Assingment 5.docx"                                         
+[3] "BCH411"                                                    
+[4] "Custom Office Templates"                                   
+[5] "desktop.ini"                                               
+[6] "Downloads"                                                 
+[7] "Enzyme acticity.xlsx"                                      
+[8] "experiment 6.docx"                                         
+[9] "experiment 6.pdf"                                          
+[10] "FeedbackHub"                                               
+[11] "Jongmin's Notebook.url"                                    
+[12] "League of Legends"                                         
+[13] "MGY311 assingment 2.pdf"                                   
+[14] "MGY314 Experiment 1.docx"                                  
+[15] "MGY314 Experiment 3.docx"                                  
+[16] "MGY314 lab 5.docx"                                         
+[17] "MGY314 lab 5.pdf"                                          
+[18] "MGY340Experiment4.docx"                                    
+[19] "MGY340Experiment4.pdf"                                     
+[20] "Nov 11 Repair assignment 1.pdf"                            
+[21] "November 29 2019 Recombination assignment 2_207913681.docx"
+[22] "OneNote Notebooks"                                         
+[23] "OnScreen Control"                                          
+[24] "plot lab 5.xlsx"                                           
+[25] "Python Scripts"                                            
+[26] "R"                                                         
+[27] "WindowsPowerShell" 
+</source>
+*Console and scripts  
+*Getting help for R
 ===Conclusion===
+*Need to keep small and clear code to post on stackOverflow to get help
+*Need to remember way to get help from Rstudio and website
+*Googling the unknown function might be prefer over search on Rstudio
+*Next: start how to code R
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
