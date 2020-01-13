@@ -10,7 +10,7 @@ __TOC__
 * [[Journal Entry 1]] - Course set up
 * [[Journal Entry 2]] - Docker set up
 * [[Journal Entry 3]] - Bioinfo Prep
-* [[Journal Entry 4]] - R Basics
+* [[Journal Entry 4]] - R set up
 
 =Insight=
 *[[Insight template]]
