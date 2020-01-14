@@ -1,0 +1,62 @@
+__TOC__
+=R code Part 1=
+===Objective===
+*Learn basic R code
+#Syntax
+#Scalars and vectors
+#Data frames
+#Lists
+Time estimated: 2 hours; taken: 2.5 hours
+Date started: 01/13/2020; date completed: 01/14/2020 
+===Progress===
+*Read Basics of R syntax
+*Read R scalars and vectors
+#Task 13: value add last number and second last number than place that sum in last place of myVec
+#Task 14: <code>vector[<row>, <column>]</code>
+*R "data frames"
+<source = "R">
+(plasmidData <- read.table(file.path("C:/Users/jmlim/OneDrive/Documents/BCH411/R_Exercise-BasicSetup/plasmidData.tsv"),
+                           sep="\t",
+                           header=TRUE,
+                           stringsAsFactors = FALSE))
+</source>
+#Task 16
+<source = "R">
+rownames(plasmidData) <- plasmidData[,1]
+</source>
+*R "Lists"
+#Task 18
+Code
+<source = "R">
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647) )
+pACYC184 <- list(size = 4245, marker = c("Tet", "Cam"), oir = "p15A")
+plasmidDB <- list()
+plasmidDB[["pUC19"]] <- pUC19
+plasmidDB[["pACYC184"]] <- pACYC184
+plasmidDB[["pBR322"]] <- list(size = 4361, marker = c("Amp", "Tet"), ori = "ColE1")
+plasmidDB[["pACYC184"]]
+min(unlist(lapply(plasmidDB, function(x){return(x$size)})))
+</source>
+
+Result
+<source = "R">
+> plasmidDB[["pACYC184"]]
+$size
+[1] 4245
+
+$marker
+[1] "Tet" "Cam"
+
+$oir
+[1] "p15A"
+
+> min(unlist(lapply(plasmidDB, function(x){return(x$size)})))
+[1] 2686
+</source>
+
+===Conclusion===
+*List and vector are different, need to careful which one should I use
+*Vector will be more useful as long as component are same type
+*Next: More R code, go over chapter 10 and beyond
+==Notes and References==
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
