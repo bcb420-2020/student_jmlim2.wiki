@@ -1,0 +1,9 @@
+__TOC__
+=R code basic part 2=
+===Objective===
+Time estimated: 1.5 hours; taken: 
+Date started: 01/15/2020; date completed: 01/15/2020
+===Progress===
+===Conclusion===
+==Notes and References==
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
