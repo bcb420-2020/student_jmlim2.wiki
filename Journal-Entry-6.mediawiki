@@ -1,9 +1,43 @@
 __TOC__
 =R code part 2=
 ===Objective===
-Time estimated: 1.5 hours; taken: 
+*Go over subsetting and filtering R objects
+Time estimated: 1.5 hours; taken: 2.5 hours
 Date started: 01/15/2020; date completed: 01/15/2020
 ===Progress===
+*Subsetting and filtering R objects
+<source = "R">
+# get rows 1:10 of the first two columns of LPSdat
+LPSdat[1:10, 1:2]
+# output rows 1:10 of the first two columns in reverse order
+LPSdat[10:1, 1:2]
+# rows 1:10 of the first two columns in reverse order,
+# but not the third row of the result
+(LPSdat[10:1, 1:2])[-3,]
+# rows 1:10 of the first two columns in random order
+#     hint: use sample()
+LPSdat[sample(1:10),]
+# rows 1:10 of the first two columns, ordered by
+# the value in the second column, ascending
+#     hint: use order()
+LPSdat[order(LPSdat[1:10,2]),1:2]
+# rows 1:10 of the column named Mo.LPS
+LPSdat$Mo.LPS[1:10]
+# rows 1:10 of the columns named Mo.LPS and Mo.ctrl
+LPSdat[1:10, c("Mo.LPS", "Mo.ctrl")]
+# all genes with gene-names that are three characters long
+# hint: use the function nchar()
+LPSdat$genes(nchar(LPSdat$genes) == 3)
+# column 1:2 of all rows with gene-names that contain
+# the string "Il" (i.e. an interleukin)
+LPSdat[grep("Il",LPSdat$genes), 1:2]
+# all genes for which B-cells are stimulated by LPS by
+# more than 2 log units.
+LPSdat[(LPSdat$B.LPS-LPSdat$B.ctrl) > 2, 1:3]
+</source>
 ===Conclusion===
 ==Notes and References==
+*There are many ways to get same result, but one method is prefer compare to other
+*Able to subset and filter the data from dataframes
+*Next: R basic code 3
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
