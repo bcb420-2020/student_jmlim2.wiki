@@ -1,5 +1,5 @@
 __TOC__
-=R code basic part 2=
+=R code part 2=
 ===Objective===
 Time estimated: 1.5 hours; taken: 
 Date started: 01/15/2020; date completed: 01/15/2020
