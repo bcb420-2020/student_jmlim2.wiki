@@ -4,7 +4,7 @@ __TOC__
 *Control structures of R
 *R functions
 *Introduction to R plots
-Time estimated: 4.5 hours; taken: 
+Time estimated: 4.5 hours; taken: 5 hours
 Date started: 01/17/2020; date completed: 01/17/2020 
 ===Progress===
 *Control structures of R
