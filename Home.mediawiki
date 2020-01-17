@@ -13,6 +13,7 @@ __TOC__
 * [[Journal Entry 4]] - R set up
 * [[Journal Entry 5]] - R code part 1
 * [[Journal Entry 6]] - R code part 2
+* [[Journal Entry 7]] - R code part 3
 
 =Insight=
 *[[Insight template]]
