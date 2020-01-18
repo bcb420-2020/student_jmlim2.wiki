@@ -3,8 +3,6 @@ __TOC__
 ===Objective===
 *Abstractions for Bioinformatics
 *Storing data
-*Bioinformatics Databases
-*The NCBI Database and Services
 Time estimated: 3 hours; taken: 6 hours
 Date started: 01/17/2020; date completed: 01/18/2020 
 ===Progress===
