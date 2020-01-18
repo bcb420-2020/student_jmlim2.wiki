@@ -17,7 +17,7 @@ while(num >= 0){
     count <- c(count, num)
     num = num-1
 }
-#[END]
+ #[END]
 (c(count, "Lift Off!"))
 [1] "3"         "2"         "1"         "0"         "Lift Off!"
 </source>
@@ -45,7 +45,7 @@ countDown <- function(num){
     result <- c(count, "Lift Off!")
     return(result)
 }
-#[END]
+ #[END]
 > countDown(5)
 [1] "5"         "4"         "3"         "2"         "1"         "0"         "Lift Off!"
 </source>
@@ -56,7 +56,6 @@ if (!requireNamespace("prada", quietly = TRUE)){
      install.packages("BiocManager")
    }
      BiocManager::install("prada")
-#[END]
 </source>
 *R Coding Style
 *Introduction to R
@@ -64,6 +63,7 @@ if (!requireNamespace("prada", quietly = TRUE)){
 ===Conclusion===
 *If there is no alternative function, create function
 *There are many types of graph, symbols, and color that I can use to design and plot the data
-*Next: R code part 4
+*Consistent with correct coding style is important to readable to others and myself
+*Next: Bioinformatics basic
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
