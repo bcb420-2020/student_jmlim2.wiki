@@ -1,0 +1,29 @@
+__TOC__
+=Bioinformatics basic part 2=
+===Objective===
+*Bioinformatics Databases
+*The NBCI Database and Service
+Time estimated: 2 hours ; taken: 2 hours
+Date started: 01/18/2020; date completed: 01/18/2020 
+===Progress===
+*Bioinformatics
+#[https://www.ncbi.nlm.nih.gov/pubmed/28053160 '''24th annual Nucleic Acids Research database issue (2017)'''] based on updated database and paper, there is increase trend of human health, from cancer mutation to drug.<ref>Galperin, M. Y., Fernández-Suárez, X. M., & Rigden, D. J. (2017). The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes. Nucleic acids research, 45(D1), D1–D11. doi:10.1093/nar/gkw1188</ref>
+#Search on google about new Nucleic Acids Research Database issue article
+#[https://www.ncbi.nlm.nih.gov/pubmed/31906604 '''24th annual Nucleic Acids Research database issue (2020)'''] further updated with breakthrough articles. Many databases created and updated.<ref>	Rigden, D. J., & Fernández, X. M. (2020). The 27th annual Nucleic Acids Research database issue and molecular biology database collection. Nucleic acids research, 48(D1), D1–D8. doi:10.1093/nar/gkz1161</ref>
+*The NCBI Database and Services
+#[https://www.ncbi.nlm.nih.gov/pubmed/30395293 '''NCBI article'''] indicates that it contain large amount of data, including GEnBank nucleic acid sequecne database and Pubmed database. It also contain multiple web application.<ref>Sayers, E. W., Agarwala, R., Bolton, E. E., Brister, J. R., Canese, K., Clark, K., … Ostell, J. (2019). Database resources of the National Center for Biotechnology Information. Nucleic acids research, 47(D1), D23–D28. doi:10.1093/nar/gky1069</ref>
+#Subtitle "Entrez Searching Options" contain all the information about how to search
+#There are 3 entries, last one is CAA98618.1
+#"Identify Conserved Domains" contains protein classification, graphical summary, list of domain hit, and reference
+#"See all 3 strucutres" contains list of protein that link to new page that contain information about proteins. It shows names of protein, taxanomy, MMDB and PDB ID
+#"Cell cycle - yeast" contain summary of yeast cell cycle and graph theory of protein interaction that part of cell cycle
+#"Homologs of the MBP1 gene" contain list of gene, protein, protein alignment, conserved domain, and related publication
+#Already download the PDF for two biochemistry paper in BCH441
+#Already set bookmarklet and foudn protein of MYSPE in BCH441
+===Conclusion===
+*NCBI contains many database with multiple web application that will be helpful when try to find the database about specific protein or gene
+*There is specific prefer structure of database and it must is rigid and flexible
+*Next: review the material for quiz and data integration
+==Notes and References==
+<references />
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
