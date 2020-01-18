@@ -5,8 +5,8 @@ __TOC__
 *Storing data
 *Bioinformatics Databases
 *The NCBI Database and Services
-Time estimated: 3 hours; taken: 
-Date started: 01/17/2020; date completed:  
+Time estimated: 3 hours; taken: 6 hours
+Date started: 01/17/2020; date completed: 01/18/2020 
 ===Progress===
 *Abstraction of Bioinformatics
 #Task1: Does not represent all types of fact. Graph with node and edge does not shows the structure of transcription factor and protein and the way they interaction. I got similar idea. I just think maybe add extra link that node lead to structure of protein and edge lead to the way protein interact in molecular level (structure)
