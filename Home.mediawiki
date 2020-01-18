@@ -15,6 +15,7 @@ __TOC__
 * [[Journal Entry 6]] - R code part 2
 * [[Journal Entry 7]] - R code part 3
 * [[Journal Entry 8]] - Bioinformatic basic part 1
+* [[Journal Entry 9]] - Bioinformatic basic part 2
 
 =Insight=
 *[[Insight template]]
