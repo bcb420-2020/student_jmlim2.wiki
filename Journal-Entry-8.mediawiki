@@ -4,10 +4,71 @@ __TOC__
 *Abstractions for Bioinformatics
 *Storing data
 *Bioinformatics Databases
-*The NCBI Databased and Services
+*The NCBI Database and Services
 Time estimated: 3 hours; taken: 
 Date started: 01/17/2020; date completed:  
 ===Progress===
+*Abstraction of Bioinformatics
+#Task1: Does not represent all types of fact. Graph with node and edge does not shows the structure of transcription factor and protein and the way they interaction. I got similar idea. I just think maybe add extra link that node lead to structure of protein and edge lead to the way protein interact in molecular level (structure)
+*Storing Data
+#Not to sure about Evaluation
+#Not able to open introductory notes of storing data for bioinformatics, use [http://steipe.biochemistry.utoronto.ca/abc/assets/BIN-Storing_data.pdf '''BCH441'''] website
+#Task
+<source = "R">
+ # task: Write an expression that returns all "school" entries from the person table.
+philDB$person$school
+ #[1] "Daoism"        "Phenomenology"
+</source>
+<source = "R">
+newName <- data.frame(id = autoincrement(philDB$person),    #Add information about Author
+                      name = "Immanuel Kant",
+                      born = "1724",
+                      died = "1804",
+                      school = "Elightenment Philosophy",
+                      stringsAsFactors = FALSE)
+
+philDB$person <- rbind(philDB$person, newName)
+
+newBook <- data.frame(id = 6:7,                             #Add information about book
+                      title = c("Critique of Pure Reason", 
+                                "Critique of Judgement"),
+                      published = c("1781",
+                                    "1790"),
+                      stringsAsFactors = FALSE)
+
+philDB$books <- rbind(philDB$books, newBook)
+
+newWork <- data.frame(id = 6:7,                              #Add information about work
+                     personID = c(5, 5),
+                     bookID = c(6, 7),
+                     stringsAsFactors = FALSE)
+
+philDB$works <- rbind(philDB$works, newWork)
+
+sel <- order(philDB$books$title)                     #Alphabetical order of book
+bID <- philDB$books$id[sel] #2376451
+sel <- numeric()
+for (ID in bID){                                     #Print out "book" - author (published year)
+  cat(sprintf("\"%s\" ", philDB$books$title[ID]))
+  cat(sprintf("- %s", philDB$person$name[philDB$works$personID[ID]]))
+  cat(sprintf(" (%s)", philDB$book$published[ID]))
+  cat("\n")
+}
+
+#[END]
+
+"Analects" - Kongzi (220 BCE)
+"Being and Time" - Martin Heidegger (1927)
+"Critique of Judgement" - Immanuel Kant (1790)
+"Critique of Pure Reason" - Immanuel Kant (1781)
+"Daodejing" - Laozi (530 BCE)
+"On the Way to Language" - Martin Heidegger (1959)
+"Zhuangzi" - Zhuangzi (300 BCE)
+</source>
+#Already create own database in BCH441
 ===Conclusion===
+*Need to be careful to what to type, easy to get lost
+*There are many types and ways of abstraction. Need to go over again later
+*Next: Bioinformatics basics part 2
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
