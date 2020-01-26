@@ -10,10 +10,15 @@ Date started: 01/25/2020 ; date completed: 01/26/2020
 *Previous method to download the dockerfile did not work.
 *Download docker from github directly
 #<code>docker build https://raw.githubusercontent.com/bcb420-2020/General_Course_Info/master/Dockerfile</code>
+*Set container as jmcontainer
+#Use code from Journal Entry 2
+#Output: be52c3d42d1dfb5a8c5f3dae5abf1a3789a9a738150d8f0b4be12b3ffa46c67f
+
 ===Conclusion===
 *Lot easier than last time since I know how to do it
 *Still need to learn how to use it for assignment 1
 *Find the database for assignment 1
 ==Notes and References==
 *https://docs.docker.com/engine/reference/commandline/build/ for download dockerfile
+*https://github.com/bcb420-2020/student_jmlim2/wiki/Journal-Entry-2 for Journal Entry 2
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
