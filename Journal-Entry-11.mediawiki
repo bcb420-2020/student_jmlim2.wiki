@@ -1,0 +1,16 @@
+__TOC__
+=Selecting GEO=
+===Objective===
+Time estimated: 2 hours; taken: 3 hours
+Date started: 01/28/2020; date completed: 01/28/2020
+===Progress===
+*Run code (Reference from lecture 3 slides)
+#Just change title as Parkinson
+
+===Conclusion===
+*Go over the database
+*Learn how to select the GEO database in R
+*Next step: analyze the database
+==Notes and References==
+*BCB420 lecture 3 slides
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
