@@ -18,6 +18,7 @@ __TOC__
 * [[Journal Entry 9]] - Bioinformatic basic part 2
 * [[Journal Entry 10]] - Setting docker
 * [[Journal Entry 11]] - Selecting GEO
+* [[Journal Entry 12]] - Final setting docker
 
 =Insight=
 *[[Insight template]]
