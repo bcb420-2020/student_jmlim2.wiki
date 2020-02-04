@@ -1,0 +1,49 @@
+__TOC__
+=Assignment 1=
+===Objective===
+Time estimated: 6 hours; taken: 7 hours 
+Date started: 02/02/2020; date completed: 02/02/2020 
+===Progress===
+*Follow most of the code from [https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1 '''lecture 4 slide''']
+*Use R Notebook instead of R console
+*My data will be [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116124 '''GSE116124''']
+*Use R
+#Separate the first column in to 3 column
+<source = R>
+#Separate the first column in to 3 total based on the id, name,and type of gene
+cell_exp <- separate(cell_exp, col = "id_gene,gene_name,gene_type", into = c("id_gene", "gene_name", "gene_type"), sep = "\\,")
+cell_exp
+</source>
+#Since my data does not have patient and treatment, I divide group based on comparison between different cell_types. Therefore, I divide into 2 groups
+<source = R>
+#Define the group
+samples <- data.frame("compare" = c("A", "A", "B", "A", "B", "A", "B", "A", "B", "B"), #group name
+                      "cell_type" = c("iPSC-control-2", "iPSC-PD-LRKK2-2",             #cell name
+                                      "hCOM-ASTRO-1", "hCOM-ASTRO-2",
+                                      "hASTRO-control-1","hASTRO-control-2",
+                                      "hASTRO-PD-LRRK2-1", "hASTRO-PD-LRRK2-2",
+                                      "iPSC-control-1", "iPSC-PD-LRKK2-1"))
+ #Add corresponding rownames to each cell
+rownames(samples) <- colnames(cell_exp)[4:13]
+</source>
+#Replicate size as two since they only replicate twice for every samples
+#For estimate common and tagwise dispersion, I only use compare value for setting model_design
+<source = R>
+#Compare different cell type within same group
+model_design <- model.matrix(~samples$compare+0) # Compare within A and b
+d <- estimateDisp(d, model_design)
+</source>
+#Save assignment as html file
+<source = R>
+---
+title: "Assignment 1"
+output: html_notebook
+---
+</source>
+===Conclusion===
+*Read the article and go over the gse to understand the data-set is crucial to analyze correctly and get right conclusion
+*Need to understand the concept of each function to make sure input the correct format of data to get expected result 
+*Next: Finalize the assignment 1, organize the words and answer the questions
+==Notes and References==
+*https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
