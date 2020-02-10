@@ -1,0 +1,15 @@
+=BioDataome=
+===1.What sort of data is it? What sort of information does it offer us?===
+*[http://dataome.mensxmachina.org '''BioDataome'''] is database of uniformly prepocessed and disease-annotated genomic and epigenomic data. There are 3 biological mart available (microarray gene expression, RNASeq gene expression, DNA methylation) with same preprocessing pipeline to provide downstream analysis datasets and automatically annotated them with Disease-Ontology terms. Also, BioDatome share the dataset with corresponding common samples and automatically discover control samples in case-control studies.
+===2.When and where was is published?===
+*Originally published in 2018 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836265 '''BioDataome: a collection of uniformly preprocessed and automatically annotated datasets for data-driven biology'''].
+===3.Is this annotation set updated regularly or is it a static source?===
+*BioDataome is updated regulary by bi-weekly with ∼500 samples and summary statistics.
+===4.Where can I find this data?===
+*Data can be downloaded directly from their website but also available through R.
+===5.How is the data formatted and released? Does it exist in some sort of standard file format?===
+*Annotated data is text format that allow universal use in csv file.
+===6.What identifiers are associated with these annotations?===
+*BioDataome use GSE identifier from GEO.
+
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
