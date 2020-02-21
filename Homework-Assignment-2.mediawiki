@@ -1,9 +1,25 @@
-__TOC__
-=Course Set up=
+=g:profiler=
 ===Objective===
-Time estimated: ; taken: 
-Date started: ; date completed:  
-===Progress===
-===Conclusion===
+Time estimated: 2 hours; taken: 1.7 hours
+Date started: 02/21/2020; date completed: 02/21/2020 
+===1.What is the top term returned in each data source?===
+#Immune response; GO:0006955
+#Immune System; REAC:R-HSA-168256
+#Alloqraft Rejection; WP:WP2328
+===2.How many genes are in each of the above genesets returned?===
+#2286genes in a term, 427genes in query, and 283genes in term and query
+#2146genes in a term, 327genes in query, and 221genes in term and query
+#88genes in a term, 259genes in query, and 32genes in term and query
+===3.How many genes from our query are found in the above genesets?===
+#283genes
+#221genes
+#32genes
+===4.Change g:profiler setting so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?===
+#Got top term as response to interferon-gamma (GO:0034341), Immunorequlatory interaction between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933), and Allograft Rejection (WP:WP2328)
+===5.Which of the 4 ovarian cancer expression subtypes do you think this list represents?===
+#Represent list of gene related to immune response
+#Subset are mesenchymal, proliferation, immunoreaction, and differentiation
+===6.Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?===
+#Only Go biologoical process has pathways associated with TFEC, such as GO:0051716, GO:0006950, GO:0050896,GO:0048522, and GO:0050794.
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
