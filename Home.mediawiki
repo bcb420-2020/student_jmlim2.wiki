@@ -21,6 +21,6 @@ __TOC__
 * [[Journal Entry 12]] - Final setting docker
 * [[Journal Entry 13]] - Assignment 1
 * [[Homework Assignment 1]] - BioDataome
-
+* [[Homework Assignment 2]] - g:profiler
 =Insight=
 *[[Insight template]]
