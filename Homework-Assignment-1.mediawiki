@@ -1,4 +1,7 @@
 =BioDataome=
+===Objective===
+Time estimated: 2 hours; taken: 1 hours
+Date started: 02/10/2020; date completed: 02/10/2020 
 ===1.What sort of data is it? What sort of information does it offer us?===
 *[http://dataome.mensxmachina.org '''BioDataome'''] is database of uniformly prepocessed and disease-annotated genomic and epigenomic data. There are 3 biological mart available (microarray gene expression, RNASeq gene expression, DNA methylation) with same preprocessing pipeline to provide downstream analysis datasets and automatically annotated them with Disease-Ontology terms. Also, BioDatome share the dataset with corresponding common samples and automatically discover control samples in case-control studies.
 ===2.When and where was is published?===
