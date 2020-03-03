@@ -1,11 +1,61 @@
 __TOC__
 =Assignment 2=
 ===Objective===
+*Finish the assignment 2
 *Differential Gene expression and Preliminary ORA
 Time estimated: 20hrs ; taken: 30hrs 
 Date started: 02/28/2020; date completed: 03/03/2020  
 ===Progress===
-
+*Follow most of the code from lecture 5 and 6
+*Use R markdown
+*Compile the assignment 1 to assignment 2 by using [https://yihui.org/knitr/demo/child/ '''child''']
+<source = "R">
+#For child document, use this format to avoid duplicate error
+`r ''````{r test-child}
+```
+```
+</source>
+*To add style on kable, use kable_styling
+*Need to load kableExtra to sue kable_styling
+<source = "R">
+kable(normalized_count_data[1:5,1:5], type="html") %>%
+  kable_styling(bootstrap_options = "striped", full_width = F)
+</source>
+*I manipulate the name of the sample to "iPSC" and "hASTRO" with patient A to D to make it easier run data
+*Normalize the count data
+<source = R>
+normalized_count_data %>%
+  mutate_at(vars(-ensembl_gene_id, -hgnc_symbol), funs(.+1)) %>%
+  mutate_at(vars(-ensembl_gene_id, -hgnc_symbol), funs(log2(.))) -> new_normalized_count_data
+</source>
+*Use CD44 as gene of interest because author mentions that they use CD44 to identify ipsc-derived astrocyte
+*If kable not able to make good table, convert it into dataframe. Might fix it
+*Use other adjust model, but filtered too much set of genes that need to be in set of significantly differentiated expressed gene.
+*There were too many genes that not able to see specific gene in plot
+<source = R>
+plot(two_models_pvalues$simple_pvalue,two_models_pvalues$cell_pvalue,
+     col = two_models_pvalues$colour,
+     cex = ifelse(two_models_pvalues$colour == "red", 1, 0.1), #This will reduce the size of plot for everything other than red
+     xlab = "simple model p-values",
+     ylab ="Cell model p-values", 
+     main="Simple vs Cell Limma")
+</source>
+*Heat map require high computational power, need to reduce the size of sample to run, top term for this assignment
+*Get list of genes that will be expressed in ipsc and astrocyte from article that reference in assignment 2
+*Use Tex to create bib file for bibliography
+*For toc-depth, # need to have space between
+<source = R>
+ "### Assignment2 ###"  #good
+ "###Assignment2###" #bad
+</source>
+*Always load require library and download the packages
+*Check the spelling
 ===Conclusion===
+*Finish assignment 2
+*I got clear gene expression difference between astrocyte and ipsc
+*On heatmap, there is little difference within same type of cell, need to identify why (likely Parkinson disease)
+*Detect Ebola virus expression in one of cell type, not sure where is come from, need to identify where it from
+*Can't detect some of genes in ipsc that are important to maintain pluripotency. Need to identify why
+*Next: start assignment 3 
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
