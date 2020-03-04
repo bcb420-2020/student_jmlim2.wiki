@@ -48,6 +48,8 @@ plot(two_models_pvalues$simple_pvalue,two_models_pvalues$cell_pvalue,
  "### Assignment2 ###"  #good
  "###Assignment2###" #bad
 </source>
+*Use volcano plot to see the up and down regulated genes
+#For volcano plot, it need to be specific format of data need to be use
 *Always load require library and download the packages
 *Check the spelling
 ===Conclusion===
