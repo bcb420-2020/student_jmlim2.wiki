@@ -58,6 +58,7 @@ plot(two_models_pvalues$simple_pvalue,two_models_pvalues$cell_pvalue,
 *On heatmap, there is little difference within same type of cell, need to identify why (likely Parkinson disease)
 *Detect Ebola virus expression in one of cell type, not sure where is come from, need to identify where it from
 *Can't detect some of genes in ipsc that are important to maintain pluripotency. Need to identify why
+*Need to study statistic
 *Next: start assignment 3 
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
