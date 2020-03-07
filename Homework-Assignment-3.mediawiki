@@ -1,12 +1,21 @@
 =GSEA=
 ===Objective===
-Time estimated: 2 hours; taken: 1.7 hours
-Date started: 03/06/2020; date completed: 03/06/2020
+Time estimated: 2 hours; taken: 1 hours
+Date started: 03/06/2020; date completed: 03/07/2020
 ===1. Explain the reasons for using each of the above parameters===
-
+*Use 1000 of permutations to make sure that it is more stable the estimation.
+*GSEA normalize the enrichment score for variation in gen set size. Since normalization is not accurate for extremely small and large gene set, I use 15 and 200 as Min and Max size. 
 ===2.What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions===
+*For Mesenchymal sub type, I got HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION as top gene set.
+*For Immunoreactive subtype, I got HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE as top gene set.
 '''What is its pvalue, ES, NES and FDR associated with it.'''<br>
+*0, 0.86477077, 2.6034422, 0 for Mesenchymal subtype
+*0, -0.8591561, 2.6034422, 0 for Immunoreactive
 '''How many genes in its leading edge?'''<br>
+*94 for Mesenchymal subtype
+*193 for Immunoreactive subtype
 '''What is the top gene associated with this geneset.'''<br>
+*PROCR
+*FBN1
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
