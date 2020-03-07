@@ -1,0 +1,12 @@
+=GSEA=
+===Objective===
+Time estimated: 2 hours; taken: 1.7 hours
+Date started: 03/06/2020; date completed: 03/06/2020
+===1. Explain the reasons for using each of the above parameters===
+
+===2.What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions===
+'''What is its pvalue, ES, NES and FDR associated with it.'''<br>
+'''How many genes in its leading edge?'''<br>
+'''What is the top gene associated with this geneset.'''<br>
+==Notes and References==
+[https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
