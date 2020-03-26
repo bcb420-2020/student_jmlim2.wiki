@@ -12,7 +12,7 @@ Date started: 02/02/2020; date completed: 02/02/2020
 <code>docker commit <docker_id> <image_name> </code>
 *I save image as bcb420
 *Load the image for next time
-<code>docker run -e PASSWORD=changeit --rm -p 8787:8787 -v C:\Users\jmlim\OneDrive\Documents\BCH411\projects:/home bcb420</code>
+<code>docker run -e PASSWORD=changeit --rm -p 8787:8787 -v C:\Users\jmlim\Desktop\bcb420\rstudio:/home risserlin/bcb420-base-image</code>
 ===Conclusion===
 *All set up
 *Next: work on assignment 1
