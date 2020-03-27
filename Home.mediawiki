@@ -21,7 +21,7 @@ __TOC__
 * [[Journal Entry 12]] - Final setting docker
 * [[Journal Entry 13]] - Assignment 1
 * [[Journal Entry 14]] - Assignment 2
-* [[Journal Entry 14]] - Assignment 3
+* [[Journal Entry 15]] - Assignment 3
 * [[Homework Assignment 1]] - BioDataome
 * [[Homework Assignment 2]] - g:profiler
 * [[Homework Assignment 3]] - GSEA
