@@ -74,6 +74,9 @@ Date started:  01/29/2020; date completed: 04/03/2020
 *Non-specific filtering of genes in high throughput experiment shows increase statistical power to detect change in gene expression levels.
 *GSVA can be adapted to analysis of RNA seq data producing results analogous to its microarray counterpart
 ===Conclusion===
+*There are many statistical involve in bioinformatics
+*Read the article about methods that will be use for analysis is helpful to fully understand what is going on
+*There might be better statistical methods to analyse gene pathways
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
 #Barrett, T., Wilhite, S. E., Ledoux, P., Evangelista, C., Kim, I. F., Tomashevsky, M., Marshall, K. A., Phillippy, K. H., Sherman, P. M., Holko, M., Yefanov, A., Lee, H., Zhang, N., Robertson, C. L., Serova, N., Davis, S., & Soboleva, A. (2013). NCBI GEO: archive for functional genomics data sets--update. Nucleic acids research, 41(Database issue), D991–D995. https://doi.org/10.1093/nar/gks1193
