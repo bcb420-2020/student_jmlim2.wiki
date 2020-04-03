@@ -1,7 +1,7 @@
 __TOC__
 =Assignment 1=
 ===Objective===
-Time estimated: 6 hours; taken: 7 hours 
+Time estimated: 20 hours; taken: 25 hours 
 Date started: 02/02/2020; date completed: 02/02/2020 
 ===Progress===
 *Follow most of the code from [https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1 '''lecture 4 slide''']
@@ -43,7 +43,7 @@ output: html_notebook
 ===Conclusion===
 *Read the article and go over the gse to understand the data-set is crucial to analyze correctly and get right conclusion
 *Need to understand the concept of each function to make sure input the correct format of data to get expected result 
-*Next: Finalize the assignment 1, organize the words and answer the questions
+*Next: Assignment 2
 ==Notes and References==
 *https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
