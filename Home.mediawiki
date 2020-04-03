@@ -7,6 +7,7 @@ __TOC__
 
 =Journal Entries=
 * [[Journal template]]
+* [[Article]]
 * [[Journal Entry 1]] - Course set up
 * [[Journal Entry 2]] - Docker set up
 * [[Journal Entry 3]] - Bioinfo Prep
