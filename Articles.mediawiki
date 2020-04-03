@@ -28,7 +28,7 @@ Date started:  01/29/2020; date completed: 04/03/2020
 * Many software interpret outdated gene list by using functional information
 * Using updated gene list lead to high confidence experimental annotation 
 > A scaling normalization method for differential expression analysis of RNA-seq data
-*Normalization si require when DNA or RNA population being compare differ in their composition
+*Normalization is require when DNA or RNA population being compare differ in their composition
 *Estimated normalization factors need to make sure that gene with same expression level in samples is not detected as DE
 *Proportion of read attributed to a given gene depends on expression properties of whole gene-set.
 *There are biological and technical situation that normalization is necessary
@@ -55,7 +55,15 @@ Date started:  01/29/2020; date completed: 04/03/2020
 * Can analyze expression profiles in terms of co-regulated set of genes or in terms of higher-order expression signatures.
 * Effective for large-scale expression
 * Use linear model to analyze experiment as a whole
-# Limma analyses can be conplied using Sweve and knitr in R
+* Limma analyses can be conplied using Sweve and knitr in R
+> Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles
+* For interpret expression data
+* Power by focusing on group of geneset that share common feature, such as biological function, chromosomal location, and regulation.
+* Determine whether member of a gene occur toward top or bottom of the geneset, which correlated with phenotypic class distinction
+* Three key elementes of the GSEA method:
+# Calculation of an Enrichment Score: reflect the degree to which a set S is overrepresented at the extreme
+# Estimation of Significance Level of ES: use empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data
+# Adjustment for Multiple Hypothesis Testing: to account for multiple hypothesis
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
@@ -66,3 +74,4 @@ Date started:  01/29/2020; date completed: 04/03/2020
 #Abbas-Aghababazadeh, F., Li, Q., & Fridley, B. L. (2018). Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing. PloS one, 13(10), e0206312. https://doi.org/10.1371/journal.pone.0206312
 #Anders, S., McCarthy, D., Chen, Y. et al. Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nat Protoc 8, 1765–1786 (2013). https://doi-org.myaccess.library.utoronto.ca/10.1038/nprot.2013.099
 #Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., & Smyth, G. K. (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic acids research, 43(7), e47. https://doi.org/10.1093/nar/gkv007
+#Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102
