@@ -55,6 +55,7 @@ Date started:  01/29/2020; date completed: 04/03/2020
 * Can analyze expression profiles in terms of co-regulated set of genes or in terms of higher-order expression signatures.
 * Effective for large-scale expression
 * Use linear model to analyze experiment as a whole
+# Limma analyses can be conplied using Sweve and knitr in R
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
