@@ -64,6 +64,7 @@ Date started:  01/29/2020; date completed: 04/03/2020
 # Calculation of an Enrichment Score: reflect the degree to which a set S is overrepresented at the extreme
 # Estimation of Significance Level of ES: use empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data
 # Adjustment for Multiple Hypothesis Testing: to account for multiple hypothesis
+> GSVA: gene set variation analysis for microarray and RNA-Seq data
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
@@ -75,3 +76,4 @@ Date started:  01/29/2020; date completed: 04/03/2020
 #Anders, S., McCarthy, D., Chen, Y. et al. Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nat Protoc 8, 1765–1786 (2013). https://doi-org.myaccess.library.utoronto.ca/10.1038/nprot.2013.099
 #Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., & Smyth, G. K. (2015). limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic acids research, 43(7), e47. https://doi.org/10.1093/nar/gkv007
 #Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102
+#Hänzelmann, S., Castelo, R., & Guinney, J. (2013). GSVA: gene set variation analysis for microarray and RNA-seq data. BMC bioinformatics, 14, 7. https://doi.org/10.1186/1471-2105-14-7
