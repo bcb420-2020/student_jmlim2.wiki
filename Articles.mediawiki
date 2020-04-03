@@ -1,5 +1,5 @@
 __TOC__
-=Article=
+=Articles=
 ===Objective===
 *Read articles that post on web page
 Time estimated: 10hrs; taken: 7hrs
@@ -42,7 +42,19 @@ Date started:  01/29/2020; date completed: 04/03/2020
 *Ignoring loss of degree of freedom because normalization lead to increase type 1 error
 *Adjust library size difference and assessment of technical artifacts to get good normalized data
 > Count-based differential expression analysis of RNA sequencing data using R and Bioconductor
-*RNA-seq differential expression analysis. 
+* RNA-seq differential expression analysis
+* The purpose of using this to identify gene whose expression level changes between cells or conditions
+* DESeq and edgeR are available as package of the Bioconductor software
+* For RNAseq data, count the number of read that fall into annotated gene and go over statistical analysis to discover quantitative change of expression between two experimental groups.
+* This can be use for multiple types of count data
+* Can run without replicate by performing a descriptive values on the basis of past experience or using housekeeping genes
+> limma powers differential expression analyses for RNA-sequencing and microarray studies
+* R/Bioconductor software package that provide solution for analyzing data from gene expression experiment.
+* Commonly used to discover gene through differential expression analyses of microarray and high-thought put PCR data.
+* Now it is available for RNAseq data.
+* Can analyze expression profiles in terms of co-regulated set of genes or in terms of higher-order expression signatures.
+* Effective for large-scale expression
+* Use linear model to analyze experiment as a whole
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
@@ -51,3 +63,4 @@ Date started:  01/29/2020; date completed: 04/03/2020
 #Wadi, L., Meyer, M., Weiser, J. et al. Impact of outdated gene annotations on pathway enrichment analysis. Nat Methods 13, 705–706 (2016). https://doi.org/10.1038/nmeth.3963
 #Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome biology, 11(3), R25. https://doi.org/10.1186/gb-2010-11-3-r25
 #Abbas-Aghababazadeh, F., Li, Q., & Fridley, B. L. (2018). Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing. PloS one, 13(10), e0206312. https://doi.org/10.1371/journal.pone.0206312
+#Anders, S., McCarthy, D., Chen, Y. et al. Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nat Protoc 8, 1765–1786 (2013). https://doi-org.myaccess.library.utoronto.ca/10.1038/nprot.2013.099
