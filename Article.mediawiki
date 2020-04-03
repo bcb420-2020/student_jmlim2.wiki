@@ -3,8 +3,14 @@ __TOC__
 ===Objective===
 *Read articles that post on webpage
 Time estimated: 10hrs; taken: 7hrs
-Date started: ; date completed:  
+Date started:  01/29/2020; date completed: 04/03/2020  
 ===Progress===
+*GEO2R:
+# Archives and freely distributes microarray, NGS, and any high-throughput functional genomic data. 
+# Maintained by NCBI.
+# Help to identify, analyse, and visualize data relevant to specific interest
+# Support MINSEQE, RNA-seq, ChIPseq, and more
+# Available GEO2R web application
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
