@@ -1,16 +1,51 @@
 __TOC__
 =Article=
 ===Objective===
-*Read articles that post on webpage
+*Read articles that post on web page
 Time estimated: 10hrs; taken: 7hrs
 Date started:  01/29/2020; date completed: 04/03/2020  
 ===Progress===
-*GEO2R:
+*GEO2R
 # Archives and freely distributes microarray, NGS, and any high-throughput functional genomic data. 
 # Maintained by NCBI.
 # Help to identify, analyse, and visualize data relevant to specific interest
 # Support MINSEQE, RNA-seq, ChIPseq, and more
 # Available GEO2R web application
+# Community re-uses GEO data and rate of re use increase
+*GEO
+# Database that support by NCBI
+# Accept data with written description for high-throughput gene expression and genomics
+# Accept variety of data, such as DNA microarray and tissue array
+# Can type the accession number into the "GEO accession"
+# GEO DataSets to search studies of interest
+# GEO Profiles to search for expression profiles of genes
+# Keyword: Can use Boolean operator (AND, OR, NOT) with general format "term[field] OPERATOR term[field]"
+# E-utils able to take sophisticate queries and perform similar to nature of the keyword searches or filtering
+# Can visualize data as a genome track and analyze with GEO2R
+*Impact of outdated gene annotation on pathway enrichment analysis
+# Outdated source can affect genomic analysis
+# Pathway analysis evaluated based on statistical enrichment of biological process
+# Many software interpret outdated gene list by using functional information
+# Using updated gene list lead to high confidence experimental annotation 
+*A scaling normalization method for differential expression analysis of RNA-seq data
+#Normalization si require when DNA or RNA population being compare differ in their composition
+#Estimated normalization factors need to make sure that gene with same expression level in samples is not detected as DE
+#Proportion of read attributed to a given gene depends on expression properties of whole gene-set.
+#There are biological and technical situation that normalization is necessary
+#Frame work and trimmed mean of M-values normalization methods for estimating relative RNA production level from RNA-seq data.
+*Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing
+#There are various normalization methods for high-throughput sequencing transcription studies
+#UQ, TMM and RLE are library size normalization methods
+#SVA, RUV, and PCA are sample normalization methods
+#TMM and RLE library size normalization methods produce similar result
+#SVA outperformed than SVA and PVA because it correctly estimate the number of latent artifacts
+#Ignoring loss of degree of freedom because normalization lead to increase type 1 error
+#Adjust library size difference and assessment of technical artifacts to get good normalized data
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
+#Barrett, T., Wilhite, S. E., Ledoux, P., Evangelista, C., Kim, I. F., Tomashevsky, M., Marshall, K. A., Phillippy, K. H., Sherman, P. M., Holko, M., Yefanov, A., Lee, H., Zhang, N., Robertson, C. L., Serova, N., Davis, S., & Soboleva, A. (2013). NCBI GEO: archive for functional genomics data sets--update. Nucleic acids research, 41(Database issue), D991–D995. https://doi.org/10.1093/nar/gks1193
+#Clough, E., & Barrett, T. (2016). The Gene Expression Omnibus Database. Methods in molecular biology (Clifton, N.J.), 1418, 93–110. https://doi.org/10.1007/978-1-4939-3578-9_5
+#Wadi, L., Meyer, M., Weiser, J. et al. Impact of outdated gene annotations on pathway enrichment analysis. Nat Methods 13, 705–706 (2016). https://doi.org/10.1038/nmeth.3963
+#Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome biology, 11(3), R25. https://doi.org/10.1186/gb-2010-11-3-r25
+#Abbas-Aghababazadeh, F., Li, Q., & Fridley, B. L. (2018). Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing. PloS one, 13(10), e0206312. https://doi.org/10.1371/journal.pone.0206312
