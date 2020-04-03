@@ -65,6 +65,14 @@ Date started:  01/29/2020; date completed: 04/03/2020
 # Estimation of Significance Level of ES: use empirical phenotype-based permutation test procedure that preserves the complex correlation structure of the gene expression data
 # Adjustment for Multiple Hypothesis Testing: to account for multiple hypothesis
 > GSVA: gene set variation analysis for microarray and RNA-Seq data
+*Framework for condensing information from gene expression profiles into a pathway or signature summary
+*Calculate sample-wise geneset enrichment scores as a function of gene inside and outside the gene set
+*It estimate variation of gene set enrichment over the samples independently of any class lave
+*GSVA itself not evaluate statistical significance for the enrichment of geneset, but can be evaluated by using conventional statistical models
+*Gene set enrichment can divide into the criteria of supervised and unsupervised, and population vs single sample assessments
+*GSVA is unsupervised and yields single sample enrichment scores
+*Non-specific filtering of genes in high throughput experiment shows increase statistical power to detect change in gene expression levels.
+*GSVA can be adapted to analysis of RNA seq data producing results analogous to its microarray counterpart
 ===Conclusion===
 ==Notes and References==
 [https://github.com/bcb420-2020/student_jmlim2/wiki '''Category:BCH420-2020_Journal''']
